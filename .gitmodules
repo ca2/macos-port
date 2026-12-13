@@ -16,3 +16,11 @@
 	path = audio
 	url = ../port-audio
 	branch = main
+[submodule "multimedia"]
+	path = multimedia
+	url = ../../cpp-port/port-multimedia
+	branch = main
+[submodule "graphics3d"]
+	path = graphics3d
+	url = ../../cpp-port/macos-lowland-port-graphics3d
+	branch = main
