@@ -20,3 +20,7 @@
 	path = graphics3d
 	url = ../../cpp-port/macos-lowland-port-graphics3d
 	branch = main
+[submodule "imaging"]
+	path = imaging
+	url = ../../cpp-port/port-imaging
+	branch = main
